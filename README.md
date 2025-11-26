@@ -36,7 +36,7 @@ app/
 
 1. **Clone the repository**
 ```bash
-git clone git@github.com:RafaelZelak/LdapAuthApi.git
+git clone https://github.com/RafaelZelak/LdapAuthApi.git
 cd LdapAuthApi
 ```
 
@@ -161,3 +161,4 @@ else:
     print(f"Authentication failed: {data['message']}")
 
 ```
+
